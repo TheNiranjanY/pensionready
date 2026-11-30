@@ -1,0 +1,154 @@
+{
+  "scheme_id": "tamil-nadu-oap",
+  "official_name": "Indira Gandhi National Old Age Pension Scheme — Tamil Nadu (Revenue Pension, e-Sevai)",
+  "former_names": ["Old Age Pension (OAP)"],
+  "jurisdiction": "IN-TN",
+  "jurisdiction_label": {
+    "en": "Tamil Nadu",
+    "hi": "तमिलनाडु",
+    "ta": "தமிழ்நாடு"
+  },
+  "target_beneficiary": "Destitute / non-working persons aged 60 or above in a BPL household, applying through Tamil Nadu e-Sevai",
+  "profile_status": "verified",
+  "questions": [
+    { "id": "age", "kind": "age" },
+    { "id": "bpl", "kind": "yesno" },
+    { "id": "non_worker", "kind": "yesno" }
+  ],
+  "rules": [
+    {
+      "id": "tn-oap-age",
+      "question_id": "age",
+      "kind": "min_age",
+      "compare_value": 60,
+      "requirement": "Age should be 60 and above.",
+      "plain_label": {
+        "en": "Age 60 or above",
+        "hi": "60 वर्ष या अधिक आयु",
+        "ta": "60 வயது அல்லது அதற்கு மேல்"
+      },
+      "source_url": "https://chennai.nic.in/oap-eligibility/"
+    },
+    {
+      "id": "tn-oap-bpl",
+      "question_id": "bpl",
+      "kind": "equals",
+      "compare_value": "yes",
+      "requirement": "Below poverty Line (Get BPL No from Corporation office in City corporation / in Rural areas from BDO office or panchayat office).",
+      "plain_label": {
+        "en": "Household below the poverty line (BPL number)",
+        "hi": "गरीबी रेखा से नीचे परिवार (बीपीएल नंबर)",
+        "ta": "வறுமைக் கோட்டுக்குக் கீழே உள்ள குடும்பம் (பிபிஎல் எண்)"
+      },
+      "source_url": "https://chennai.nic.in/oap-eligibility/"
+    },
+    {
+      "id": "tn-oap-non-worker",
+      "question_id": "non_worker",
+      "kind": "equals",
+      "compare_value": "yes",
+      "requirement": "Destitute. Non workers.",
+      "plain_label": {
+        "en": "Destitute / not in regular work",
+        "hi": "निराश्रित / नियमित काम में नहीं",
+        "ta": "ஆதரவற்ற / வழக்கமான வேலையில்லாத"
+      },
+      "source_url": "https://chennai.nic.in/oap-eligibility/"
+    }
+  ],
+  "documents": [
+    {
+      "id": "photo",
+      "name": { "en": "Photo", "hi": "फोटो", "ta": "புகைப்படம்" },
+      "why": {
+        "en": "A passport-size photograph for the application.",
+        "hi": "आवेदन के लिए पासपोर्ट आकार की तस्वीर।",
+        "ta": "விண்ணப்பத்திற்கான பாஸ்போர்ட் அளவு புகைப்படம்."
+      },
+      "source_url": "https://chennai.nic.in/oap-eligibility/"
+    },
+    {
+      "id": "ration-card",
+      "name": {
+        "en": "Smart card or ration card",
+        "hi": "स्मार्ट कार्ड या राशन कार्ड",
+        "ta": "ஸ்மார்ட் கார்டு அல்லது ரேஷன் கார்டு"
+      },
+      "why": {
+        "en": "Proof of household and BPL status.",
+        "hi": "परिवार और बीपीएल स्थिति का प्रमाण।",
+        "ta": "குடும்பம் மற்றும் பிபிஎல் நிலைக்கான ஆதாரம்."
+      },
+      "source_url": "https://chennai.nic.in/oap-eligibility/"
+    },
+    {
+      "id": "aadhaar",
+      "name": { "en": "Aadhaar", "hi": "आधार", "ta": "ஆதார்" },
+      "why": {
+        "en": "Identity proof listed for this scheme. Never share your OTP with anyone.",
+        "hi": "इस योजना के लिए पहचान प्रमाण। अपना ओटीपी किसी को न दें।",
+        "ta": "இந்தத் திட்டத்திற்கான அடையாள ஆதாரம். உங்கள் OTP-ஐ யாருக்கும் கொடுக்க வேண்டாம்."
+      },
+      "source_url": "https://chennai.nic.in/oap-eligibility/"
+    },
+    {
+      "id": "voter-id",
+      "name": {
+        "en": "Voter ID",
+        "hi": "मतदाता पहचान पत्र",
+        "ta": "வாக்காளர் அடையாள அட்டை"
+      },
+      "why": {
+        "en": "Address and identity proof.",
+        "hi": "पता और पहचान प्रमाण।",
+        "ta": "முகவரி மற்றும் அடையாள ஆதாரம்."
+      },
+      "source_url": "https://chennai.nic.in/oap-eligibility/"
+    },
+    {
+      "id": "bank-passbook",
+      "name": {
+        "en": "Bank passbook",
+        "hi": "बैंक पासबुक",
+        "ta": "வங்கி பாஸ்புக்"
+      },
+      "why": {
+        "en": "The pension is credited to a bank or post office account.",
+        "hi": "पेंशन बैंक या डाकघर खाते में जमा की जाती है।",
+        "ta": "ஓய்வூதியம் வங்கி அல்லது அஞ்சலக கணக்கில் செலுத்தப்படும்."
+      },
+      "source_url": "https://chennai.nic.in/oap-eligibility/"
+    },
+    {
+      "id": "bpl-number",
+      "name": { "en": "BPL number", "hi": "बीपीएल नंबर", "ta": "பிபிஎல் எண்" },
+      "why": {
+        "en": "Issued by the Corporation, BDO or panchayat office.",
+        "hi": "निगम, बीडीओ या पंचायत कार्यालय से जारी।",
+        "ta": "கார்ப்பரேஷன், பிடிஓ அல்லது பஞ்சாயத்து அலுவலகத்தால் வழங்கப்படும்."
+      },
+      "source_url": "https://chennai.nic.in/oap-eligibility/"
+    }
+  ],
+  "application_channel": {
+    "label": {
+      "en": "e-Sevai centre — Tamil Nadu e-District portal",
+      "hi": "ई-सेवा केंद्र — तमिलनाडु ई-डिस्ट्रिक्ट पोर्टल",
+      "ta": "இ-சேவை மையம் — தமிழ்நாடு இ-டிஸ்ட்ரிக்ட் போர்ட்டல்"
+    },
+    "url": "https://www.tnesevai.tn.gov.in/",
+    "note": {
+      "en": "Old Age Pension is a Revenue Pension service on the e-District CSC portal. Apply at an e-Sevai centre. This tool does not submit applications.",
+      "hi": "वृद्धावस्था पेंशन ई-डिस्ट्रिक्ट सीएससी पोर्टल पर एक राजस्व पेंशन सेवा है। ई-सेवा केंद्र पर आवेदन करें। यह टूल आवेदन जमा नहीं करता।",
+      "ta": "முதியோர் ஓய்வூதியம் இ-டிஸ்ட்ரிக்ட் CSC போர்ட்டலில் வருவாய்த் துறை ஓய்வூதிய சேவையாகும். இ-சேவை மையத்தில் விண்ணப்பிக்கவும். இந்தக் கருவி விண்ணப்பங்களைச் சமர்ப்பிக்காது."
+    }
+  },
+  "source_urls": [
+    "https://chennai.nic.in/oap-eligibility/",
+    "https://www.tnesevai.tn.gov.in/Pages/PPT/CSCOperator_REV_201_Indira_Gandhi_National_Old_Age.pdf"
+  ],
+  "source_page_updated": "02.10.2021",
+  "last_verified_at": "2026-11-30",
+  "verified_by": "Hackathon team — desk check of official district page and e-Sevai operator guide",
+  "language_versions": ["en", "hi", "ta"]
+}

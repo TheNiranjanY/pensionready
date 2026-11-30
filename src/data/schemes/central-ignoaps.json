@@ -1,0 +1,66 @@
+{
+  "scheme_id": "central-ignoaps",
+  "official_name": "Indira Gandhi National Old Age Pension Scheme (IGNOAPS)",
+  "former_names": ["National Old Age Pension Scheme (NOAPS)"],
+  "jurisdiction": "IN",
+  "jurisdiction_label": {
+    "en": "All India (central scheme)",
+    "hi": "पूरा भारत (केंद्रीय योजना)",
+    "ta": "இந்தியா முழுவதும் (மத்திய திட்டம்)"
+  },
+  "target_beneficiary": "Persons aged 60 or above belonging to a household below the poverty line",
+  "profile_status": "verified",
+  "questions": [
+    { "id": "age", "kind": "age" },
+    { "id": "bpl", "kind": "yesno" }
+  ],
+  "rules": [
+    {
+      "id": "ignoaps-age",
+      "question_id": "age",
+      "kind": "min_age",
+      "compare_value": 60,
+      "requirement": "The age of the applicant (male or female) should be 60 years or above.",
+      "plain_label": {
+        "en": "Age 60 or above",
+        "hi": "60 वर्ष या अधिक आयु",
+        "ta": "60 வயது அல்லது அதற்கு மேல்"
+      },
+      "source_url": "https://nsap.dord.gov.in/circular.do?method=faq"
+    },
+    {
+      "id": "ignoaps-bpl",
+      "question_id": "bpl",
+      "kind": "equals",
+      "compare_value": "yes",
+      "requirement": "The applicant must belong to a Below Poverty Line (BPL) family according to the criteria prescribed by the Govt. of India. Pension under IGNOAPS is granted to a person who is 60 years or above and belongs to a household below the poverty line.",
+      "plain_label": {
+        "en": "Household below the poverty line (BPL)",
+        "hi": "गरीबी रेखा से नीचे परिवार (बीपीएल)",
+        "ta": "வறுமைக் கோட்டுக்குக் கீழே உள்ள குடும்பம் (பிபிஎல்)"
+      },
+      "source_url": "https://nsap.dord.gov.in/circular.do?method=faq"
+    }
+  ],
+  "documents": [],
+  "application_channel": {
+    "label": {
+      "en": "Your State/UT implementing office (Gram Panchayat, Municipality or Social Welfare office)",
+      "hi": "आपका राज्य/केंद्रशासित प्रदेश कार्यान्वयन कार्यालय (ग्राम पंचायत, नगरपालिका या समाज कल्याण कार्यालय)",
+      "ta": "உங்கள் மாநில அரசு செயல்படுத்தும் அலுவலகம் (கிராம பஞ்சாயத்து, நகராட்சி அல்லது சமூக நல அலுவலகம்)"
+    },
+    "url": "https://nsap.dord.gov.in/",
+    "note": {
+      "en": "NSAP is implemented by the States/UTs. The applicant may approach the appropriate authority for grant of pension. This tool does not know your state's document list unless a verified profile is loaded.",
+      "hi": "एनएसएपी राज्यों/केंद्रशासित प्रदेशों द्वारा लागू किया जाता है। आवेदक पेंशन के लिए उपयुक्त प्राधिकारी से संपर्क कर सकता है। जब तक सत्यापित प्रोफ़ाइल लोड न हो, यह टूल आपके राज्य की दस्तावेज़ सूची नहीं जानता।",
+      "ta": "தேசிய சமூக உதவித் திட்டம் மாநிலங்களால் செயல்படுத்தப்படுகிறது. ஓய்வூதியத்திற்காக பொருத்தமான அதிகாரியை அணுகலாம். சரிபார்க்கப்பட்ட சுயவிவரம் ஏற்றப்படாத வரை இந்தக் கருவிக்கு உங்கள் மாநில ஆவணப் பட்டியல் தெரியாது."
+    }
+  },
+  "source_urls": [
+    "https://nsap.dord.gov.in/circular.do?method=faq"
+  ],
+  "source_page_updated": "Not displayed on page",
+  "last_verified_at": "2026-11-30",
+  "verified_by": "Hackathon team — desk check of official page",
+  "language_versions": ["en", "hi", "ta"]
+}
